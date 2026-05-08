@@ -1,0 +1,26 @@
+{
+  "name": "boxgirl",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "tauri:android": "ANDROID_HOME=\"$HOME/Library/Android/sdk\" tauri android",
+    "tauri:build": "ANDROID_HOME=\"$HOME/Library/Android/sdk\" tauri build",
+    "tauri:android:build": "ANDROID_HOME=\"$HOME/Library/Android/sdk\" tauri android build",
+    "tauri:android:dev": "ANDROID_HOME=\"$HOME/Library/Android/sdk\" tauri android dev",
+    "tauri:android:debug": "ANDROID_HOME=\"$HOME/Library/Android/sdk\" tauri android build --debug"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.1",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.11.0",
+    "phaser": "^3.88.0"
+  }
+}

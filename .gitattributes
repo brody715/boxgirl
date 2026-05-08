@@ -1,0 +1,5 @@
+app-icon.png filter=lfs diff=lfs merge=lfs -text
+src-tauri/icons/**/*.png filter=lfs diff=lfs merge=lfs -text
+src-tauri/icons/**/*.icns filter=lfs diff=lfs merge=lfs -text
+src-tauri/icons/**/*.ico filter=lfs diff=lfs merge=lfs -text
+src-tauri/gen/android/**/*.png filter=lfs diff=lfs merge=lfs -text

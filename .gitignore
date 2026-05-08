@@ -1,0 +1,10 @@
+node_modules
+dist
+.vite
+*.local
+.playwright-cli
+.playwright-mcp
+assets
+.DS_Store
+docs/**/*.png
+src-tauri/gen/android/**/*.jar

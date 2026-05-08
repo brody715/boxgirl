@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Boxgirl</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #000; }
+    #game-container { width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; }
+    canvas { display: block; image-rendering: pixelated; }
+
+    #rotate-hint {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: #1a1a2e;
+      z-index: 9999;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      font-family: sans-serif;
+      color: #e0e0e0;
+    }
+    #rotate-hint .phone {
+      font-size: 64px;
+      transform: rotate(90deg);
+      animation: wiggle 1.5s ease-in-out infinite;
+    }
+    @keyframes wiggle {
+      0%, 100% { transform: rotate(90deg); }
+      50% { transform: rotate(80deg); }
+    }
+    #rotate-hint span {
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    @media (orientation: portrait) {
+      #rotate-hint { display: flex; }
+      #game-container { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="rotate-hint">
+    <div class="phone">📱</div>
+    <span>请旋转手机</span>
+  </div>
+  <div id="game-container"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
