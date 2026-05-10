@@ -1010,6 +1010,12 @@ export class GameScene extends Phaser.Scene {
 
   private registerShutdownCleanup(): void {
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+      const win = window as typeof window & { render_game_to_text?: () => string };
+      if (win.render_game_to_text === this.debugRenderHandler) {
+        delete win.render_game_to_text;
+      }
+      this.debugRenderHandler = undefined;
+
       if (this.hudPointerHandler) {
         this.input.off('pointerdown', this.hudPointerHandler, this);
         this.hudPointerHandler = undefined;
@@ -1017,14 +1023,13 @@ export class GameScene extends Phaser.Scene {
       this.isPaused = false;
       this.fireHeldLastFrame = false;
       this.grenadeChargeStartTime = null;
-      this.physics.world.resume();
+      try {
+        this.physics?.world?.resume();
+      } catch {
+        // Phaser may already have torn down Arcade Physics during scene shutdown.
+      }
       this.waveMgr?.destroy();
       this.controls?.destroy();
-      const win = window as typeof window & { render_game_to_text?: () => string };
-      if (win.render_game_to_text === this.debugRenderHandler) {
-        delete win.render_game_to_text;
-      }
-      this.debugRenderHandler = undefined;
     });
   }
 

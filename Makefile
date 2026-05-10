@@ -81,7 +81,7 @@ KEY_PASS := boxgirl123
 GRADLE_DIR := src-tauri/gen/android
 GRADLEW := $(GRADLE_DIR)/gradlew
 UNSIGNED_APK := $(GRADLE_DIR)/app/build/outputs/apk/universal/release/app-universal-release-unsigned.apk
-SIGNED_APK := src-tauri/target/release/Boxgirl-0.0.1.apk
+SIGNED_APK := src-tauri/target/release/Boxgirl-0.1.0.apk
 
 export JAVA_HOME
 export ANDROID_HOME
