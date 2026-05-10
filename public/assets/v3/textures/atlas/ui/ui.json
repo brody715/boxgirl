@@ -1,0 +1,315 @@
+{
+  "frames": {
+    "screen-game-over/btn-menu.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 368,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 368,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 368,
+        "h": 108
+      }
+    },
+    "screen-game-over/btn-retry.png": {
+      "frame": {
+        "x": 370,
+        "y": 0,
+        "w": 368,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 368,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 368,
+        "h": 110
+      }
+    },
+    "screen-game-over/label-best.png": {
+      "frame": {
+        "x": 0,
+        "y": 112,
+        "w": 368,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 368,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 368,
+        "h": 68
+      }
+    },
+    "screen-game-over/label-score.png": {
+      "frame": {
+        "x": 370,
+        "y": 112,
+        "w": 368,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 368,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 368,
+        "h": 66
+      }
+    },
+    "screen-game-over/label-wave.png": {
+      "frame": {
+        "x": 0,
+        "y": 182,
+        "w": 368,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 368,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 368,
+        "h": 66
+      }
+    },
+    "screen-game-over/title-game-over.png": {
+      "frame": {
+        "x": 0,
+        "y": 250,
+        "w": 758,
+        "h": 137
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 758,
+        "h": 137
+      },
+      "sourceSize": {
+        "w": 758,
+        "h": 137
+      }
+    },
+    "screen-open/btn-high-score.png": {
+      "frame": {
+        "x": 0,
+        "y": 389,
+        "w": 238,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 238,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 238,
+        "h": 64
+      }
+    },
+    "screen-open/btn-no-text.png": {
+      "frame": {
+        "x": 240,
+        "y": 389,
+        "w": 211,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 211,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 211,
+        "h": 64
+      }
+    },
+    "screen-open/btn-staret-primary.png": {
+      "frame": {
+        "x": 0,
+        "y": 455,
+        "w": 344,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 344,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 344,
+        "h": 116
+      }
+    },
+    "screen-open/btn-start-2.png": {
+      "frame": {
+        "x": 346,
+        "y": 455,
+        "w": 332,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 332,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 332,
+        "h": 117
+      }
+    },
+    "screen-open/handle-left-corner.png": {
+      "frame": {
+        "x": 680,
+        "y": 455,
+        "w": 61,
+        "h": 59
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 61,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 61,
+        "h": 59
+      }
+    },
+    "screen-open/handle-middile.png": {
+      "frame": {
+        "x": 0,
+        "y": 574,
+        "w": 132,
+        "h": 39
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 132,
+        "h": 39
+      },
+      "sourceSize": {
+        "w": 132,
+        "h": 39
+      }
+    },
+    "screen-open/handle-right-corner.png": {
+      "frame": {
+        "x": 134,
+        "y": 574,
+        "w": 64,
+        "h": 59
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 59
+      }
+    },
+    "screen-open/sub-title-slime-world.png": {
+      "frame": {
+        "x": 200,
+        "y": 574,
+        "w": 423,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 423,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 423,
+        "h": 62
+      }
+    },
+    "screen-open/title-boxgirl.png": {
+      "frame": {
+        "x": 0,
+        "y": 638,
+        "w": 690,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 690,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 690,
+        "h": 157
+      }
+    }
+  },
+  "meta": {
+    "app": "rygame-image",
+    "version": "0.1.0",
+    "image": "ui.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 758,
+      "h": 795
+    },
+    "scale": "1"
+  }
+}

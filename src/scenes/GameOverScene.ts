@@ -1,6 +1,9 @@
 import Phaser from 'phaser';
 import { GAME_WIDTH, GAME_HEIGHT } from '../config/constants';
 import { setHighScore, getHighScore } from '../utils/storage';
+import { ASSET_FRAMES, ASSET_KEYS } from '../resources/ResourceLoader';
+import { MusicManager } from '../systems/MusicManager';
+import { startFreshGame } from './startFreshGame';
 
 interface GameOverData {
   score: number;
@@ -13,75 +16,66 @@ export class GameOverScene extends Phaser.Scene {
   }
 
   create(data: GameOverData): void {
+    MusicManager.stop();
+
     const score = data.score ?? 0;
     const wave = data.wave ?? 1;
 
     setHighScore(score);
     const cx = GAME_WIDTH / 2;
+    const cy = GAME_HEIGHT / 2;
+    const best = getHighScore();
 
-    // Background
-    this.add.rectangle(cx, GAME_HEIGHT / 2, GAME_WIDTH, GAME_HEIGHT, 0x000000, 0.85);
+    this.add.image(cx, cy, ASSET_KEYS.gameOverBg)
+      .setDisplaySize(GAME_WIDTH, GAME_HEIGHT);
 
-    // Title
-    this.add.text(cx, 140, 'GAME OVER', {
-      fontSize: '52px',
-      color: '#e94560',
-      fontFamily: 'monospace',
+    this.add.rectangle(cx, cy, GAME_WIDTH, GAME_HEIGHT, 0x000000, 0.08);
+
+    this.add.image(cx, 118, ASSET_KEYS.ui, ASSET_FRAMES.ui.gameOver.title)
+      .setScale(0.8)
+      .setDepth(2);
+
+    this.addStatRow(cx, 248, ASSET_FRAMES.ui.gameOver.labelScore, score);
+    this.addStatRow(cx, 318, ASSET_FRAMES.ui.gameOver.labelWave, wave);
+    this.addStatRow(cx, 388, ASSET_FRAMES.ui.gameOver.labelBest, best);
+
+    this.createImageButton(cx, 480, ASSET_FRAMES.ui.gameOver.retry, () => startFreshGame(this), 1);
+    this.createImageButton(cx, 586, ASSET_FRAMES.ui.gameOver.menu, () => this.scene.start('Menu'), 0.86);
+  }
+
+  private addStatRow(x: number, y: number, frame: string, value: number): void {
+    this.add.image(x, y, ASSET_KEYS.ui, frame)
+      .setScale(0.92)
+      .setDepth(2);
+
+    const valueText = String(value).padStart(6, '0');
+    const fontSize = valueText.length > 6 ? Math.max(20, 28 - (valueText.length - 6) * 2) : 28;
+
+    this.add.text(x + 146, y - 1, valueText, {
+      fontSize: `${fontSize}px`,
+      color: '#ffffff',
+      fontFamily: 'Arial Rounded MT Bold, Arial, sans-serif',
       fontStyle: 'bold',
-      stroke: '#000',
+      stroke: '#221823',
       strokeThickness: 4,
-    }).setOrigin(0.5);
+      letterSpacing: 1,
+    }).setOrigin(1, 0.5).setDepth(3);
+  }
 
-    // Stats
-    this.add.text(cx, 260, `SCORE: ${score.toLocaleString()}`, {
-      fontSize: '28px',
-      color: '#ffffff',
-      fontFamily: 'monospace',
-    }).setOrigin(0.5);
+  private createImageButton(
+    x: number,
+    y: number,
+    frame: string,
+    onClick: () => void,
+    scale: number,
+  ): void {
+    const button = this.add.image(x, y, ASSET_KEYS.ui, frame)
+      .setScale(scale)
+      .setDepth(3)
+      .setInteractive({ useHandCursor: true });
 
-    this.add.text(cx, 310, `WAVE: ${wave}`, {
-      fontSize: '20px',
-      color: '#aaaacc',
-      fontFamily: 'monospace',
-    }).setOrigin(0.5);
-
-    this.add.text(cx, 350, `BEST: ${getHighScore().toLocaleString()}`, {
-      fontSize: '18px',
-      color: '#ffdd44',
-      fontFamily: 'monospace',
-    }).setOrigin(0.5);
-
-    // Retry button
-    const btnY = 460;
-    const btn = this.add.rectangle(cx, btnY, 220, 50, 0xe94560);
-    btn.setStrokeStyle(2, 0xff6680);
-    btn.setInteractive({ useHandCursor: true });
-
-    this.add.text(cx, btnY, 'RETRY', {
-      fontSize: '22px',
-      color: '#ffffff',
-      fontFamily: 'monospace',
-      fontStyle: 'bold',
-    }).setOrigin(0.5);
-
-    btn.on('pointerover', () => btn.setFillStyle(0xff5570));
-    btn.on('pointerout', () => btn.setFillStyle(0xe94560));
-    btn.on('pointerdown', () => this.scene.start('Game'));
-
-    // Menu button
-    const menuBtnY = 530;
-    const menuBtn = this.add.rectangle(cx, menuBtnY, 220, 44, 0x333344);
-    menuBtn.setStrokeStyle(1, 0x555566);
-    menuBtn.setInteractive({ useHandCursor: true });
-
-    this.add.text(cx, menuBtnY, 'MENU', {
-      fontSize: '18px',
-      color: '#aaaacc',
-      fontFamily: 'monospace',
-    }).setOrigin(0.5);
-
-    menuBtn.on('pointerover', () => menuBtn.setFillStyle(0x444466));
-    menuBtn.on('pointerout', () => menuBtn.setFillStyle(0x333344));
-    menuBtn.on('pointerdown', () => this.scene.start('Menu'));
+    button.on('pointerover', () => button.setScale(scale * 1.035));
+    button.on('pointerout', () => button.setScale(scale));
+    button.on('pointerdown', onClick);
   }
 }

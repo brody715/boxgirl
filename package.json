@@ -1,6 +1,6 @@
 {
   "name": "boxgirl",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -21,6 +21,7 @@
   },
   "dependencies": {
     "@tauri-apps/api": "^2.11.0",
+    "lucide-static": "^1.14.0",
     "phaser": "^3.88.0"
   }
 }

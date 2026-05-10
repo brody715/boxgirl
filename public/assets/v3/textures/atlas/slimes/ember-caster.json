@@ -1,0 +1,175 @@
+{
+  "frames": {
+    "idle/e_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 148
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 148
+      },
+      "sourceSize": {
+        "w": 129,
+        "h": 148
+      }
+    },
+    "idle/n_000.png": {
+      "frame": {
+        "x": 131,
+        "y": 0,
+        "w": 168,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 153
+      }
+    },
+    "idle/ne_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 155,
+        "w": 135,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 135,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 135,
+        "h": 158
+      }
+    },
+    "idle/nw_000.png": {
+      "frame": {
+        "x": 137,
+        "y": 155,
+        "w": 130,
+        "h": 158
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 130,
+        "h": 158
+      },
+      "sourceSize": {
+        "w": 130,
+        "h": 158
+      }
+    },
+    "idle/s_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 315,
+        "w": 166,
+        "h": 153
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 166,
+        "h": 153
+      },
+      "sourceSize": {
+        "w": 166,
+        "h": 153
+      }
+    },
+    "idle/se_000.png": {
+      "frame": {
+        "x": 168,
+        "y": 315,
+        "w": 167,
+        "h": 161
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 161
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 161
+      }
+    },
+    "idle/sw_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 478,
+        "w": 150,
+        "h": 159
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 159
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 159
+      }
+    },
+    "idle/w_000.png": {
+      "frame": {
+        "x": 152,
+        "y": 478,
+        "w": 131,
+        "h": 150
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 131,
+        "h": 150
+      },
+      "sourceSize": {
+        "w": 131,
+        "h": 150
+      }
+    }
+  },
+  "meta": {
+    "app": "rygame-image",
+    "version": "0.1.0",
+    "image": "ember-caster.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 335,
+      "h": 637
+    },
+    "scale": "1"
+  }
+}

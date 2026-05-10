@@ -5,14 +5,14 @@ export const TILE_SIZE = 40;
 
 // ref1.md §3.2: 100 HP, 4.2 tiles/sec, 0.35s invincibility
 export const PLAYER = {
-  SPEED: 168, // 4.2 tiles/sec × 40px
+  SPEED: 220,
   MAX_HP: 100,
   SIZE: 28,
   INVINCIBLE_MS: 350,
 };
 
 export const WEAPON_KEYS = [
-  'pistol', 'uzi', 'shotgun', 'barrel', 'rocket',
+  'pistol', 'uzi', 'shotgun', 'grenade', 'barrel', 'rocket', 'railgun', 'airstrike',
 ] as const;
 
 export type WeaponType = (typeof WEAPON_KEYS)[number];
@@ -22,8 +22,11 @@ export const WEAPON_UNLOCK_WAVE: Record<WeaponType, number> = {
   pistol: 1,
   uzi: 1,
   shotgun: 1,
+  grenade: 1,
   barrel: 3,
-  rocket: 6,
+  rocket: 5,
+  railgun: 7,
+  airstrike: 9,
 };
 
 // ref1.md §7.2: Weapon level by multiplier
@@ -79,11 +82,11 @@ export const SPAWN = {
 
 // ref1.md §14.4: On-screen enemy caps
 export const ENEMY_CAPS = [
-  { waveMin: 1, waveMax: 5, cap: 30 },
-  { waveMin: 6, waveMax: 10, cap: 50 },
-  { waveMin: 11, waveMax: 20, cap: 80 },
-  { waveMin: 21, waveMax: 30, cap: 120 },
-  { waveMin: 31, waveMax: Infinity, cap: 160 },
+  { waveMin: 1, waveMax: 5, cap: 28 },
+  { waveMin: 6, waveMax: 10, cap: 42 },
+  { waveMin: 11, waveMax: 20, cap: 64 },
+  { waveMin: 21, waveMax: 30, cap: 82 },
+  { waveMin: 31, waveMax: Infinity, cap: 96 },
 ];
 
 // ref1.md §16.1: Map dimensions (40×28 total with 28×18 interior room)

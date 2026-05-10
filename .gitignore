@@ -4,7 +4,16 @@ dist
 *.local
 .playwright-cli
 .playwright-mcp
-assets
+# assets
 .DS_Store
 docs/**/*.png
 src-tauri/gen/android/**/*.jar
+src-tauri/*.keystore
+src-tauri/keystore.properties
+output/
+.venv
+# python
+__pycache__/
+*.pyc
+ai-assets
+/boxgirl

@@ -1,0 +1,335 @@
+{
+  "frames": {
+    "grass-east-sand-west-variant.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 119
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 119
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 119
+      }
+    },
+    "grass-north-sand-south-variant.png": {
+      "frame": {
+        "x": 169,
+        "y": 0,
+        "w": 167,
+        "h": 119
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 119
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 119
+      }
+    },
+    "grass-north-sand-south.png": {
+      "frame": {
+        "x": 338,
+        "y": 0,
+        "w": 167,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 117
+      }
+    },
+    "grass-southeast-corner.png": {
+      "frame": {
+        "x": 0,
+        "y": 121,
+        "w": 167,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 121
+      }
+    },
+    "grass-southwest-corner.png": {
+      "frame": {
+        "x": 169,
+        "y": 121,
+        "w": 168,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 122
+      }
+    },
+    "grass-southwest-sand-northeast.png": {
+      "frame": {
+        "x": 339,
+        "y": 121,
+        "w": 168,
+        "h": 119
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 119
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 119
+      }
+    },
+    "grass-west-sand-east-variant.png": {
+      "frame": {
+        "x": 0,
+        "y": 245,
+        "w": 168,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 121
+      }
+    },
+    "grass-west-sand-east.png": {
+      "frame": {
+        "x": 170,
+        "y": 245,
+        "w": 167,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 117
+      }
+    },
+    "grass-with-sand-islands.png": {
+      "frame": {
+        "x": 339,
+        "y": 245,
+        "w": 169,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 169,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 169,
+        "h": 123
+      }
+    },
+    "grass-with-sand-patches.png": {
+      "frame": {
+        "x": 0,
+        "y": 370,
+        "w": 168,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 122
+      }
+    },
+    "sand-north-grass-south.png": {
+      "frame": {
+        "x": 170,
+        "y": 370,
+        "w": 168,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 117
+      }
+    },
+    "sand-northwest-grass-southeast.png": {
+      "frame": {
+        "x": 340,
+        "y": 370,
+        "w": 167,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 120
+      }
+    },
+    "sand-west-grass-east-variant.png": {
+      "frame": {
+        "x": 0,
+        "y": 494,
+        "w": 168,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 121
+      }
+    },
+    "sand-west-grass-east.png": {
+      "frame": {
+        "x": 170,
+        "y": 494,
+        "w": 168,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 117
+      }
+    },
+    "sand-with-grass-corners.png": {
+      "frame": {
+        "x": 340,
+        "y": 494,
+        "w": 168,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 123
+      }
+    },
+    "sand-with-grass-islands.png": {
+      "frame": {
+        "x": 0,
+        "y": 619,
+        "w": 167,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 122
+      }
+    }
+  },
+  "meta": {
+    "app": "rygame-image",
+    "version": "0.1.0",
+    "image": "transition.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 508,
+      "h": 741
+    },
+    "scale": "1"
+  }
+}

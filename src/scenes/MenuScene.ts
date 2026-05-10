@@ -1,6 +1,9 @@
 import Phaser from 'phaser';
-import { GAME_WIDTH, GAME_HEIGHT } from '../config/constants';
+import { GAME_HEIGHT, GAME_WIDTH } from '../config/constants';
 import { getHighScore } from '../utils/storage';
+import { ASSET_FRAMES, ASSET_KEYS } from '../resources/ResourceLoader';
+import { MusicManager } from '../systems/MusicManager';
+import { startFreshGame } from './startFreshGame';
 
 export class MenuScene extends Phaser.Scene {
   constructor() {
@@ -9,63 +12,57 @@ export class MenuScene extends Phaser.Scene {
 
   create(): void {
     const cx = GAME_WIDTH / 2;
+    const cy = GAME_HEIGHT / 2;
+    const open = ASSET_FRAMES.ui.open;
+    MusicManager.play(this, ASSET_KEYS.titleBgm);
 
-    // Title
-    this.add.text(cx, 120, 'BOXGIRL', {
-      fontSize: '64px',
-      color: '#e94560',
-      fontFamily: 'monospace',
-      fontStyle: 'bold',
-    }).setOrigin(0.5);
+    this.add.image(cx, cy, ASSET_KEYS.menuBg)
+      .setDisplaySize(GAME_WIDTH, GAME_HEIGHT)
+      .setInteractive()
+      .on('pointerdown', () => MusicManager.play(this, ASSET_KEYS.titleBgm));
 
-    this.add.text(cx, 180, 'The Zombie Wars', {
-      fontSize: '18px',
-      color: '#888899',
-      fontFamily: 'monospace',
-    }).setOrigin(0.5);
+    this.add.image(cx, 104, ASSET_KEYS.ui, open.title)
+      .setScale(0.78)
+      .setDepth(2);
 
-    // Start button
-    const btnY = 350;
-    const btn = this.add.rectangle(cx, btnY, 240, 56, 0xe94560);
-    btn.setStrokeStyle(2, 0xff6680);
-    btn.setInteractive({ useHandCursor: true });
+    this.add.image(cx, 214, ASSET_KEYS.ui, open.subtitle)
+      .setScale(0.76)
+      .setDepth(2);
 
-    const btnText = this.add.text(cx, btnY, 'START GAME', {
-      fontSize: '22px',
-      color: '#ffffff',
-      fontFamily: 'monospace',
-      fontStyle: 'bold',
-    }).setOrigin(0.5);
+    this.createImageButton(cx, 410, open.startPrimary, 1, () => startFreshGame(this));
 
-    btn.on('pointerover', () => btn.setFillStyle(0xff5570));
-    btn.on('pointerout', () => btn.setFillStyle(0xe94560));
-    btn.on('pointerdown', () => this.scene.start('Game'));
+    const highScore = getHighScore();
+    this.add.image(cx, 570, ASSET_KEYS.ui, open.highScore)
+      .setScale(0.82)
+      .setDepth(2);
 
-    // High score
-    const hs = getHighScore();
-    if (hs > 0) {
-      this.add.text(cx, 440, `HIGH SCORE: ${hs.toLocaleString()}`, {
-        fontSize: '16px',
-        color: '#ffdd44',
-        fontFamily: 'monospace',
-      }).setOrigin(0.5);
+    if (highScore > 0) {
+      this.add.text(cx, 608, String(highScore).padStart(8, '0'), {
+        fontSize: '20px',
+        color: '#ffe84a',
+        fontFamily: 'Arial Rounded MT Bold, Arial, sans-serif',
+        fontStyle: 'bold',
+        stroke: '#19131d',
+        strokeThickness: 5,
+      }).setOrigin(0.5).setDepth(3);
     }
-
-    // Instructions
-    const instructions = [
-      'LEFT STICK  —  Move',
-      'RIGHT STICK —  Aim & Shoot',
-      'BOTTOM BAR  —  Switch Weapon',
-      '',
-      'Kill all enemies to clear each wave.',
-      'Collect ammo and health drops.',
-    ];
-    this.add.text(cx, 560, instructions.join('\n'), {
-      fontSize: '13px',
-      color: '#666677',
-      fontFamily: 'monospace',
-      align: 'center',
-      lineSpacing: 6,
-    }).setOrigin(0.5);
   }
+
+  private createImageButton(
+    x: number,
+    y: number,
+    frame: string,
+    scale: number,
+    onClick: () => void,
+  ): void {
+    const button = this.add.image(x, y, ASSET_KEYS.ui, frame)
+      .setScale(scale)
+      .setDepth(3)
+      .setInteractive({ useHandCursor: true });
+
+    button.on('pointerover', () => button.setScale(scale * 1.035));
+    button.on('pointerout', () => button.setScale(scale));
+    button.on('pointerdown', onClick);
+  }
+
 }

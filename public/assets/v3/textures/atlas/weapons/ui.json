@@ -1,0 +1,215 @@
+{
+  "frames": {
+    "airstrike_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 145,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 145,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 151
+      }
+    },
+    "barrel_000.png": {
+      "frame": {
+        "x": 147,
+        "y": 0,
+        "w": 145,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 145,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 151
+      }
+    },
+    "fake-wall_000.png": {
+      "frame": {
+        "x": 294,
+        "y": 0,
+        "w": 144,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 151
+      }
+    },
+    "grenade_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 153,
+        "w": 144,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 151
+      }
+    },
+    "mine_000.png": {
+      "frame": {
+        "x": 146,
+        "y": 153,
+        "w": 145,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 145,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 151
+      }
+    },
+    "pistol_000.png": {
+      "frame": {
+        "x": 293,
+        "y": 153,
+        "w": 144,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 151
+      }
+    },
+    "railgun_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 306,
+        "w": 145,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 145,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 151
+      }
+    },
+    "rocket_000.png": {
+      "frame": {
+        "x": 147,
+        "y": 306,
+        "w": 146,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 146,
+        "h": 151
+      }
+    },
+    "shotgun_000.png": {
+      "frame": {
+        "x": 295,
+        "y": 306,
+        "w": 146,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 146,
+        "h": 151
+      }
+    },
+    "uzi_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 459,
+        "w": 145,
+        "h": 151
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 145,
+        "h": 151
+      },
+      "sourceSize": {
+        "w": 145,
+        "h": 151
+      }
+    }
+  },
+  "meta": {
+    "app": "rygame-image",
+    "version": "0.1.0",
+    "image": "ui.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 441,
+      "h": 610
+    },
+    "scale": "1"
+  }
+}

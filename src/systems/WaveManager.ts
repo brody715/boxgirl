@@ -1,9 +1,10 @@
 import Phaser from 'phaser';
-import { generateWave } from '../config/waves';
+import { generateWave, type WaveDef } from '../config/waves';
 import { WORLD, TILE_SIZE, SPAWN } from '../config/constants';
+import type { EnemyType } from '../config/enemies';
 import type { DoorPosition } from '../utils/mapgen';
 
-export type SpawnType = 'zombie' | 'devil';
+export type SpawnType = EnemyType;
 
 export interface SpawnEvent {
   type: SpawnType;
@@ -18,12 +19,14 @@ export class WaveManager {
   private enemiesRemaining: number = 0;
   private spawnQueue: SpawnEvent[] = [];
   private spawnTimer: Phaser.Time.TimerEvent | null = null;
+  private waveDef: WaveDef | null = null;
   private betweenWaves: boolean = false;
   private doors: DoorPosition[];
   private doorConsecutive: Map<number, number> = new Map();
 
   public onWaveComplete: (() => void) | null = null;
   public onSpawnReady: ((event: SpawnEvent) => void) | null = null;
+  public canSpawn: (() => boolean) | null = null;
 
   constructor(scene: Phaser.Scene, doors: DoorPosition[]) {
     this.scene = scene;
@@ -35,11 +38,15 @@ export class WaveManager {
   }
 
   get enemiesLeft(): number {
-    return this.enemiesRemaining + this.spawnQueue.length;
+    return this.enemiesRemaining;
   }
 
   get isBetweenWaves(): boolean {
     return this.betweenWaves;
+  }
+
+  get onScreenCap(): number {
+    return this.waveDef?.onScreenCap ?? 30;
   }
 
   startFirstWave(): void {
@@ -50,15 +57,13 @@ export class WaveManager {
   startNextWave(): void {
     this.waveNumber++;
     const def = generateWave(this.waveNumber);
+    this.waveDef = def;
     this.enemiesRemaining = def.totalEnemies;
     this.betweenWaves = false;
+    this.spawnTimer?.destroy();
+    this.spawnTimer = null;
 
-    const zombieCount = Math.floor(def.totalEnemies * def.zombieRatio);
-    const devilCount = def.totalEnemies - zombieCount;
-    const allTypes: SpawnType[] = [
-      ...Array(zombieCount).fill('zombie'),
-      ...Array(devilCount).fill('devil'),
-    ];
+    const allTypes = this.buildSpawnTypes(def.totalEnemies);
     Phaser.Utils.Array.Shuffle(allTypes);
 
     // Build spawn queue using door positions
@@ -81,13 +86,44 @@ export class WaveManager {
       delay: def.spawnInterval,
       callback: this.tickSpawn,
       callbackScope: this,
-      repeat: this.spawnQueue.length - 1,
+      loop: true,
     });
   }
 
+  private buildSpawnTypes(total: number): SpawnType[] {
+    const types: SpawnType[] = [];
+    const add = (type: SpawnType, count: number) => {
+      for (let i = 0; i < count; i++) types.push(type);
+    };
+
+    const bossCount = this.waveNumber > 0 && this.waveNumber % 5 === 0 ? 1 : 0;
+    const pool = Math.max(0, total - bossCount);
+    const devilCount = this.waveNumber >= 4 ? Math.floor(pool * Math.min(0.28, 0.08 + this.waveNumber * 0.01)) : 0;
+    const fatCount = this.waveNumber >= 3 ? Math.floor(pool * Math.min(0.22, 0.08 + this.waveNumber * 0.008)) : 0;
+    const fastCount = this.waveNumber >= 2 ? Math.floor(pool * Math.min(0.32, 0.14 + this.waveNumber * 0.01)) : 0;
+    const basicCount = Math.max(0, pool - devilCount - fatCount - fastCount);
+
+    add('bossDevil', bossCount);
+    add('devil', devilCount);
+    add('fatZombie', fatCount);
+    add('fastZombie', fastCount);
+    add('zombie', basicCount);
+    return types;
+  }
+
   private tickSpawn(): void {
-    const event = this.spawnQueue.shift();
-    if (event) {
+    if (this.spawnQueue.length === 0) {
+      this.spawnTimer?.destroy();
+      this.spawnTimer = null;
+      return;
+    }
+
+    const def = this.waveDef;
+    const batchMax = def ? Phaser.Math.Between(def.spawnBatchMin, def.spawnBatchMax) : 1;
+    for (let i = 0; i < batchMax; i++) {
+      if (this.canSpawn && !this.canSpawn()) return;
+      const event = this.spawnQueue.shift();
+      if (!event) return;
       this.onSpawnReady?.(event);
     }
   }

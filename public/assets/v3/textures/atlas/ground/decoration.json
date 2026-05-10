@@ -1,0 +1,475 @@
+{
+  "frames": {
+    "dirt-patch-brown.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 55
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 55
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 55
+      }
+    },
+    "flower-blue-cluster.png": {
+      "frame": {
+        "x": 106,
+        "y": 0,
+        "w": 76,
+        "h": 59
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 76,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 76,
+        "h": 59
+      }
+    },
+    "flower-gray-cluster.png": {
+      "frame": {
+        "x": 184,
+        "y": 0,
+        "w": 79,
+        "h": 69
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 79,
+        "h": 69
+      },
+      "sourceSize": {
+        "w": 79,
+        "h": 69
+      }
+    },
+    "flower-mixed-cluster.png": {
+      "frame": {
+        "x": 265,
+        "y": 0,
+        "w": 69,
+        "h": 63
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 69,
+        "h": 63
+      },
+      "sourceSize": {
+        "w": 69,
+        "h": 63
+      }
+    },
+    "flower-white-cluster.png": {
+      "frame": {
+        "x": 0,
+        "y": 71,
+        "w": 79,
+        "h": 59
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 79,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 79,
+        "h": 59
+      }
+    },
+    "flower-yellow-single.png": {
+      "frame": {
+        "x": 81,
+        "y": 71,
+        "w": 50,
+        "h": 71
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 71
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 71
+      }
+    },
+    "grass-broadleaf-bush.png": {
+      "frame": {
+        "x": 133,
+        "y": 71,
+        "w": 85,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 85,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 85,
+        "h": 65
+      }
+    },
+    "grass-clover-cluster.png": {
+      "frame": {
+        "x": 220,
+        "y": 71,
+        "w": 80,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 65
+      }
+    },
+    "grass-creeping-vines.png": {
+      "frame": {
+        "x": 0,
+        "y": 144,
+        "w": 84,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 84,
+        "h": 56
+      }
+    },
+    "grass-short-reeds.png": {
+      "frame": {
+        "x": 86,
+        "y": 144,
+        "w": 62,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 62,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 62,
+        "h": 60
+      }
+    },
+    "grass-tall-reeds.png": {
+      "frame": {
+        "x": 150,
+        "y": 144,
+        "w": 68,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 68,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 68,
+        "h": 80
+      }
+    },
+    "ground-scorch-core.png": {
+      "frame": {
+        "x": 220,
+        "y": 144,
+        "w": 100,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 60
+      }
+    },
+    "petal-scatter-pink.png": {
+      "frame": {
+        "x": 0,
+        "y": 226,
+        "w": 89,
+        "h": 61
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 89,
+        "h": 61
+      },
+      "sourceSize": {
+        "w": 89,
+        "h": 61
+      }
+    },
+    "sand-patch-light.png": {
+      "frame": {
+        "x": 91,
+        "y": 226,
+        "w": 95,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 95,
+        "h": 60
+      }
+    },
+    "sand-scatter-light.png": {
+      "frame": {
+        "x": 188,
+        "y": 226,
+        "w": 95,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 95,
+        "h": 52
+      }
+    },
+    "sandstone-pavers-large.png": {
+      "frame": {
+        "x": 0,
+        "y": 289,
+        "w": 83,
+        "h": 47
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 83,
+        "h": 47
+      },
+      "sourceSize": {
+        "w": 83,
+        "h": 47
+      }
+    },
+    "sandstone-pavers-scattered.png": {
+      "frame": {
+        "x": 85,
+        "y": 289,
+        "w": 77,
+        "h": 45
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 77,
+        "h": 45
+      },
+      "sourceSize": {
+        "w": 77,
+        "h": 45
+      }
+    },
+    "sandstone-tiles-small.png": {
+      "frame": {
+        "x": 164,
+        "y": 289,
+        "w": 96,
+        "h": 49
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 49
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 49
+      }
+    },
+    "slime-drops-small.png": {
+      "frame": {
+        "x": 0,
+        "y": 340,
+        "w": 81,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 81,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 81,
+        "h": 48
+      }
+    },
+    "slime-puddle-large.png": {
+      "frame": {
+        "x": 83,
+        "y": 340,
+        "w": 93,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 93,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 93,
+        "h": 60
+      }
+    },
+    "stone-pavers-large.png": {
+      "frame": {
+        "x": 178,
+        "y": 340,
+        "w": 85,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 85,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 85,
+        "h": 56
+      }
+    },
+    "stone-pebbles-small.png": {
+      "frame": {
+        "x": 265,
+        "y": 340,
+        "w": 60,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 60,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 60,
+        "h": 50
+      }
+    },
+    "stone-rubble-gray.png": {
+      "frame": {
+        "x": 0,
+        "y": 402,
+        "w": 84,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 84,
+        "h": 56
+      }
+    }
+  },
+  "meta": {
+    "app": "rygame-image",
+    "version": "0.1.0",
+    "image": "decoration.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 334,
+      "h": 458
+    },
+    "scale": "1"
+  }
+}

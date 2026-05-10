@@ -1,0 +1,255 @@
+{
+  "frames": {
+    "dirt-packed.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 126
+      }
+    },
+    "dirt-rough.png": {
+      "frame": {
+        "x": 169,
+        "y": 0,
+        "w": 167,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 126
+      }
+    },
+    "grass-clover.png": {
+      "frame": {
+        "x": 338,
+        "y": 0,
+        "w": 167,
+        "h": 125
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 125
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 125
+      }
+    },
+    "grass-dark-clean.png": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 167,
+        "h": 125
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 125
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 125
+      }
+    },
+    "grass-light-clean.png": {
+      "frame": {
+        "x": 169,
+        "y": 128,
+        "w": 167,
+        "h": 125
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 125
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 125
+      }
+    },
+    "grass-sand-speckled.png": {
+      "frame": {
+        "x": 338,
+        "y": 128,
+        "w": 167,
+        "h": 125
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 125
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 125
+      }
+    },
+    "sand-cracked.png": {
+      "frame": {
+        "x": 0,
+        "y": 255,
+        "w": 167,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 123
+      }
+    },
+    "sand-light-clean.png": {
+      "frame": {
+        "x": 169,
+        "y": 255,
+        "w": 168,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 168,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 168,
+        "h": 123
+      }
+    },
+    "sand-mottled.png": {
+      "frame": {
+        "x": 339,
+        "y": 255,
+        "w": 167,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 123
+      }
+    },
+    "sand-scorched.png": {
+      "frame": {
+        "x": 0,
+        "y": 380,
+        "w": 167,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 126
+      }
+    },
+    "sand-warm-clean.png": {
+      "frame": {
+        "x": 169,
+        "y": 380,
+        "w": 166,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 166,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 166,
+        "h": 123
+      }
+    },
+    "stone-paved.png": {
+      "frame": {
+        "x": 337,
+        "y": 380,
+        "w": 167,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 167,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 167,
+        "h": 126
+      }
+    }
+  },
+  "meta": {
+    "app": "rygame-image",
+    "version": "0.1.0",
+    "image": "base.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 506,
+      "h": 506
+    },
+    "scale": "1"
+  }
+}

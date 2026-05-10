@@ -18,9 +18,13 @@ export class WeaponManager {
       this.levels.set(key, 1);
     }
 
-    // Pistol starts unlocked
-    this.unlocked.add('pistol');
-    this.ammo.set('pistol', -1); // infinite
+    for (const key of WEAPON_KEYS) {
+      if (WEAPON_UNLOCK_WAVE[key] <= 1) {
+        this.unlocked.add(key);
+        const def = WEAPON_DEFS[key];
+        this.ammo.set(key, def.infiniteAmmo ? -1 : def.levels[0].maxAmmo);
+      }
+    }
   }
 
   get currentWeaponKey(): WeaponType {
@@ -140,20 +144,22 @@ export class WeaponManager {
     }
   }
 
-  addAmmo(weapon: WeaponType, amount: number): void {
-    if (!this.unlocked.has(weapon)) return;
+  addAmmo(weapon: WeaponType, amount: number): number {
+    if (!this.unlocked.has(weapon)) return 0;
     const weaponDef = WEAPON_DEFS[weapon];
-    if (weaponDef.infiniteAmmo) return;
+    if (weaponDef.infiniteAmmo) return 0;
     const current = this.ammo.get(weapon) ?? 0;
     const level = this.levels.get(weapon) ?? 1;
     const maxAmmo = weaponDef.levels[level - 1]?.maxAmmo ?? 999;
-    this.ammo.set(weapon, Math.min(current + amount, maxAmmo));
+    const next = Math.min(current + amount, maxAmmo);
+    this.ammo.set(weapon, next);
+    return Math.max(0, next - current);
   }
 
   /** Get ammo display for HUD */
   getAmmoDisplay(type: WeaponType): string {
     const weaponDef = WEAPON_DEFS[type];
-    if (weaponDef.infiniteAmmo) return 'inf';
+    if (weaponDef.infiniteAmmo) return '∞';
     const ammo = this.ammo.get(type) ?? 0;
     return String(ammo);
   }

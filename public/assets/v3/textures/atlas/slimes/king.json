@@ -1,0 +1,175 @@
+{
+  "frames": {
+    "idle/e_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 141,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 141,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 141,
+        "h": 193
+      }
+    },
+    "idle/n_000.png": {
+      "frame": {
+        "x": 143,
+        "y": 0,
+        "w": 156,
+        "h": 195
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 156,
+        "h": 195
+      },
+      "sourceSize": {
+        "w": 156,
+        "h": 195
+      }
+    },
+    "idle/ne_000.png": {
+      "frame": {
+        "x": 301,
+        "y": 0,
+        "w": 151,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 151,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 151,
+        "h": 194
+      }
+    },
+    "idle/nw_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 197,
+        "w": 149,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 190
+      }
+    },
+    "idle/s_000.png": {
+      "frame": {
+        "x": 151,
+        "y": 197,
+        "w": 153,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 153,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 153,
+        "h": 190
+      }
+    },
+    "idle/se_000.png": {
+      "frame": {
+        "x": 306,
+        "y": 197,
+        "w": 153,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 153,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 153,
+        "h": 194
+      }
+    },
+    "idle/sw_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 393,
+        "w": 149,
+        "h": 189
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 149,
+        "h": 189
+      },
+      "sourceSize": {
+        "w": 149,
+        "h": 189
+      }
+    },
+    "idle/w_000.png": {
+      "frame": {
+        "x": 151,
+        "y": 393,
+        "w": 141,
+        "h": 193
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 141,
+        "h": 193
+      },
+      "sourceSize": {
+        "w": 141,
+        "h": 193
+      }
+    }
+  },
+  "meta": {
+    "app": "rygame-image",
+    "version": "0.1.0",
+    "image": "king.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 459,
+      "h": 586
+    },
+    "scale": "1"
+  }
+}

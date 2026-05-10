@@ -8,9 +8,9 @@ export interface WaveDef {
   prepTime: number;          // seconds between waves (§14.2)
 }
 
-// ref1.md §14.3: total = 8 + wave×4 + floor(wave^1.35)
+// Tuned to match the original first-wave readout while keeping early waves readable.
 function totalEnemies(wave: number): number {
-  return 8 + wave * 4 + Math.floor(Math.pow(wave, 1.35));
+  return 13 + wave * 4 + Math.floor(Math.pow(wave, 1.15));
 }
 
 // ref1.md §14.6: Enemy composition by wave range
@@ -26,7 +26,7 @@ function getZombieRatio(wave: number): number {
 
 // ref1.md §14.5: Spawn interval
 function getSpawnInterval(wave: number): number {
-  if (wave <= 3) return 800;
+  if (wave <= 3) return 1200;
   if (wave <= 7) return 600;
   if (wave <= 12) return 450;
   if (wave <= 20) return 300;
@@ -42,11 +42,11 @@ function getSpawnBatch(wave: number): { min: number; max: number } {
 
 // ref1.md §14.4: On-screen enemy cap
 function getOnScreenCap(wave: number): number {
-  if (wave <= 5) return 30;
-  if (wave <= 10) return 50;
-  if (wave <= 20) return 80;
-  if (wave <= 30) return 120;
-  return 160;
+  if (wave <= 5) return 28;
+  if (wave <= 10) return 42;
+  if (wave <= 20) return 64;
+  if (wave <= 30) return 82;
+  return 96;
 }
 
 // ref1.md §14.2: Prep time between waves

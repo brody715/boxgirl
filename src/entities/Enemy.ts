@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import type { EnemyDef } from '../config/enemies';
+import { ASSET_FRAMES } from '../resources/ResourceLoader';
 
 export type AIState = 'idle' | 'chase' | 'attack' | 'hurt';
 
@@ -13,12 +14,13 @@ export abstract class Enemy extends Phaser.Physics.Arcade.Sprite {
   protected lastAttackTime: number = 0;
   public aiState: AIState = 'idle';
   protected def: EnemyDef;
-  private stuckTimer: number = 0;  // frames stuck at near-zero velocity
+  private facing: EnemyDirection = 's';
 
   constructor(scene: Phaser.Scene, x: number, y: number, def: EnemyDef, texture: string) {
-    super(scene, x, y, texture);
+    super(scene, x, y, texture, ASSET_FRAMES.slime.s);
     scene.add.existing(this);
     scene.physics.add.existing(this);
+    this.setOrigin(0.5, 1);
 
     this.def = def;
     this.hp = def.hp;
@@ -29,11 +31,10 @@ export abstract class Enemy extends Phaser.Physics.Arcade.Sprite {
     this.attackCooldown = def.attackCooldown;
 
     const body = this.body as Phaser.Physics.Arcade.Body;
-    body.setSize(20, 20);
-    body.setOffset(6, 8);
+    this.alignBodyToFeet();
     body.setCollideWorldBounds(true);
 
-    this.setDepth(20);
+    this.setDepth(y);
   }
 
   takeDamage(amount: number): boolean {
@@ -52,6 +53,32 @@ export abstract class Enemy extends Phaser.Physics.Arcade.Sprite {
     });
 
     return this.hp <= 0;
+  }
+
+  applyKnockback(angle: number, strength: number): void {
+    if (strength <= 0 || !this.active) return;
+    const body = this.body as Phaser.Physics.Arcade.Body | undefined;
+    if (!body?.enable) return;
+
+    const force = 180 * strength;
+    this.aiState = 'hurt';
+    this.setVelocity(Math.cos(angle) * force, Math.sin(angle) * force);
+    this.scene.time.delayedCall(95 + strength * 45, () => {
+      if (!this.active) return;
+      this.setVelocity(0, 0);
+      this.aiState = 'chase';
+    });
+  }
+
+  getBulletHitArea(): { x: number; y: number; radiusX: number; radiusY: number } {
+    const radiusX = Math.max(72, Math.min(135, this.def.size * 3.0));
+    const radiusY = Math.max(52, Math.min(105, this.def.size * 2.25));
+    return {
+      x: this.x,
+      y: this.y - radiusY * 0.68,
+      radiusX,
+      radiusY,
+    };
   }
 
   canAttack(): boolean {
@@ -75,9 +102,8 @@ export abstract class Enemy extends Phaser.Physics.Arcade.Sprite {
     const vx = (dx / dist) * this.speed;
     const vy = (dy / dist) * this.speed;
     this.setVelocity(vx, vy);
-
-    // Flip to face player
-    this.setFlipX(dx < 0);
+    this.setDepth(this.y);
+    this.updateFacing(Math.atan2(dy, dx));
 
     return false;
   }
@@ -87,4 +113,26 @@ export abstract class Enemy extends Phaser.Physics.Arcade.Sprite {
   }
 
   abstract get isRanged(): boolean;
+
+  protected alignBodyToFeet(): void {
+    const body = this.body as Phaser.Physics.Arcade.Body | undefined;
+    if (!body) return;
+    const footWidth = Math.max(44, Math.min(96, this.def.size * 2.05));
+    const footHeight = Math.max(26, Math.min(56, this.def.size * 1.0));
+    body.setSize(footWidth, footHeight);
+    body.setOffset((this.frame.width - footWidth) / 2, this.frame.height - footHeight - 22);
+  }
+
+  private updateFacing(angle: number): void {
+    const normalized = Phaser.Math.Angle.Normalize(angle);
+    const index = Math.round(normalized / (Math.PI / 4)) % 8;
+    const dirs: EnemyDirection[] = ['e', 'se', 's', 'sw', 'w', 'nw', 'n', 'ne'];
+    const next = dirs[index];
+    if (next === this.facing) return;
+    this.facing = next;
+    this.setFrame(ASSET_FRAMES.slime[next]);
+    this.alignBodyToFeet();
+  }
 }
+
+type EnemyDirection = 'e' | 'se' | 's' | 'sw' | 'w' | 'nw' | 'n' | 'ne';

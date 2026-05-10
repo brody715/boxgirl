@@ -1,0 +1,115 @@
+{
+  "frames": {
+    "ammo-box_idle_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 170
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 170
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 170
+      }
+    },
+    "barrel_idle_000.png": {
+      "frame": {
+        "x": 162,
+        "y": 0,
+        "w": 129,
+        "h": 189
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 189
+      },
+      "sourceSize": {
+        "w": 129,
+        "h": 189
+      }
+    },
+    "fire-patch_idle_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 191,
+        "w": 192,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 192,
+        "h": 183
+      }
+    },
+    "health-box_idle_000.png": {
+      "frame": {
+        "x": 0,
+        "y": 376,
+        "w": 160,
+        "h": 169
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 169
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 169
+      }
+    },
+    "mines_idle_000.png": {
+      "frame": {
+        "x": 162,
+        "y": 376,
+        "w": 105,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 105,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 105,
+        "h": 72
+      }
+    }
+  },
+  "meta": {
+    "app": "rygame-image",
+    "version": "0.1.0",
+    "image": "placeable.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 291,
+      "h": 545
+    },
+    "scale": "1"
+  }
+}
